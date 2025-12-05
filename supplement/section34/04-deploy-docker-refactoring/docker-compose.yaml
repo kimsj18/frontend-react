@@ -1,0 +1,17 @@
+# docker-compose build 으로 도커 빌드
+# docker-compose up 으로 도커 실행
+
+version: "3.7"
+
+# 컴퓨터들
+services:
+  # 컴퓨터 이름
+  my-frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - 3000:3000
+  #my-backend:
+
+  #my-database:
