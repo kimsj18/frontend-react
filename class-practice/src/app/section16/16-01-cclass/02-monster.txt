@@ -1,0 +1,46 @@
+class Monster {
+    power = 50
+    attack(){
+        console.log("공격합니다.")
+    }
+}
+undefined
+
+const myMonster = new Monster()
+undefined
+
+myMonster
+Monster {power: 50}power: 50[[Prototype]]: Objectattack: ƒ attack()constructor: class Monster[[Prototype]]: Object
+
+myMonster.power
+50
+
+myMonster.attack()
+VM586:4 공격합니다.
+undefined
+
+class superMonster extends Monster{
+    run(){
+        console.log("도망가")
+    }
+
+    // 오버라이딩
+    attack(){
+        console.log("두번때리기")
+    }
+}
+undefined
+
+const mySMonster = new superMonster()
+undefined
+
+mySMonster.power
+50
+
+mySMonster.run()
+VM1130:3 도망가
+undefined
+
+mySMonster.attack()
+VM1130:8 두번때리기
+undefined

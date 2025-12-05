@@ -1,0 +1,28 @@
+const profile = {
+    name: "철수",
+    age: 12,
+    school : "다람쥐초등학교"
+}
+undefined
+
+delete profile.school
+true
+
+profile
+{name: '철수', age: 12}age: 12name: "철수"[[Prototype]]: Object
+
+const profile = {
+    name: "철수",
+    age: 12,
+    school : "다람쥐초등학교"
+}
+undefined
+
+const {school, ...rest} = profile
+undefined
+
+rest
+{name: '철수', age: 12}
+
+profile
+{name: '철수', age: 12, school: '다람쥐초등학교'}

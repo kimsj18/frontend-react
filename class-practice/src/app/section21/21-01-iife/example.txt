@@ -1,0 +1,18 @@
+
+(function 함수선언식() {
+    console.log("철수")
+})()
+VM167:2 철수
+undefined
+
+(function () {
+    console.log("영희입니다.")
+})()
+VM279:2 영희입니다.
+undefined
+
+(() => {
+    console.log("훈이입니다.")
+})()
+VM394:2 훈이입니다.
+undefined

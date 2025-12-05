@@ -1,0 +1,15 @@
+const profile = {
+    name:"철수",
+    age: 12,
+    school: function(){
+        console.log(this)
+    }
+}
+undefined
+
+profile.school()
+VM1647:5 {name: '철수', age: 12, school: ƒ}age: 12name: "철수"school: ƒ ()length: 0name: "school"prototype: {}arguments: nullcaller: null[[FunctionLocation]]: VM1647:4[[Prototype]]: ƒ ()[[Scopes]]: Scopes[2][[Prototype]]: Object
+undefined
+
+this
+Window {0: Window, window: Window, self: Window, document: document, name: '', location: Location, …}

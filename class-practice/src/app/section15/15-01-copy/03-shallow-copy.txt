@@ -1,0 +1,17 @@
+const profile1 = {
+    name: "철수",
+    age: 12
+}
+undefined
+const profile2 = {
+    ...profile1
+}
+undefined
+profile2.name = "영희"
+
+'영희'
+Window {0: Window, window: Window, self: Window, document: document, name: '', location: Location, …}
+profile2
+{name: '영희', age: 12}
+profile1
+{name: '철수', age: 12}

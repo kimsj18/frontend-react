@@ -1,0 +1,7 @@
+packages:
+  - "@commons/ui"
+  - "frontend-admin"
+  - "frontend-owner"
+  - "frontend-user"
+  # - "frontend-*"  #각각 안쓰고 이렇게 해도됨
+# 패키지로 묶어 모노레프로 묶는다?

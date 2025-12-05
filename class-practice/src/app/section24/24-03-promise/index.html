@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <title>promise 실습</title>
+
+    <script>
+        const 프로필조회기능 = () => {
+            // 기다렸다가 성공/실패 처리하는 기능들 성공/실패 처리 통합을 위해 사용 
+            new Promise((resolve, reject) => {
+                // 서버에 프로필조회 API 요청하는데 3초 걸리는 상황을 가정
+                setTimeout(() => {
+                    // 1. 성공했다면?
+                    const profile = "철수프로필"
+                    resolve(profile)
+
+                    // 2. 실패했다면?
+                    reject("프로필조회 실패")
+
+                }, 3000)
+            }).then((성공한결과) => {
+                console.log(성공한결과) // 철수프로필
+            }).catch((실패한결과) => {
+                console.log(실패한결과) // 프로필조회 실패
+            })
+            console.log("끝!")
+        }
+
+    </script>
+</head>
+
+<body>
+    <button onclick="프로필조회기능()">프로필조회</button>
+</body>
+
+</html>

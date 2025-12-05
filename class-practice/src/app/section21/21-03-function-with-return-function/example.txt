@@ -1,0 +1,67 @@
+1. 함수를 리턴하는 함수
+function aaa() {
+
+    const apple = 10
+
+     return function bbb(){
+        const banana = 20
+        console.log(apple)
+        console.log(banana)
+    }
+}
+undefined
+
+aaa()
+ƒ bbb(){
+        const banana = 20
+        console.log(apple)
+        console.log(banana)
+    }
+
+(aaa())()
+VM934:7 10
+VM934:8 20
+undefined
+
+2. 함수를 리턴하는 함수 - 인자
+function aaa(apple) {
+
+     return function bbb(banana){
+        console.log(apple)
+        console.log(banana)
+    }
+}
+undefined
+
+aaa(10)(20)
+VM1096:4 10
+VM1096:5 20
+undefined
+
+3. 함수를 리턴하는 화살표함수
+const aaa = (apple) => (banana) => {
+    console.log(apple)
+    console.log(banana)
+  }
+undefined
+
+aaa(10)(20)
+VM1394:2 10
+VM1394:3 20
+undefined
+
+3. 함수를 리턴하는 화살표함수 (여러개일때)
+const aaa = (apple) => (banana) => (tomato) => (orange) => {
+    console.log(apple)
+    console.log(banana)
+    console.log(tomato)
+    console.log(orange)
+  }
+undefined
+
+aaa(10)(20)(30)(40)
+VM1605:2 10
+VM1605:3 20
+VM1605:4 30
+VM1605:5 40
+undefined

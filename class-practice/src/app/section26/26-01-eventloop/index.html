@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <title>이벤트 루프 실습</title>
+
+    <script>
+        const onClickButton = () => {
+            console.log("시작")
+
+            setTimeout(() => {
+                console.log("3초뒤에 시작")
+            }, 3000)
+
+            let sum = 0;
+            for (let i = 0; i <= 999999900; i++) {
+                sum += 1;
+            }
+
+            console.log("끝")
+            console.log(sum)
+
+        }
+
+
+    </script>
+</head>
+
+<body>
+    <button onclick="onClickButton()">시작하기</button>
+</body>
+
+</html>

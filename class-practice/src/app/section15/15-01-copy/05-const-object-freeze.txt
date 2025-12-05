@@ -1,0 +1,29 @@
+const profile = {
+    name: "철수",
+    age: 12
+}
+undefined
+profile.name = "영희"
+'영희'
+profile = {
+    name: "영희",
+    age: 12
+}
+VM3029:1 Uncaught TypeError: Assignment to constant variable.
+    at <anonymous>:1:9
+(anonymous) @ VM3029:1Understand this error 
+
+//const 는 못바꾼다!
+근대 왜 바뀌냐?
+컨스트는 객체, 배열 내부값은 변경 가능하다
+지정된 참조는 바꿀수없지만, 참조가 가르키는 내부 값은 바꿀수 잆다.
+
+그럼 아예 수정 못하게할수없나?
+Object.freeze() 사용
+
+Object.freeze(profile)
+{name: '영희', age: 12}
+profile.name = "맹구"
+'맹구'
+profile
+{name: '영희', age: 12}
